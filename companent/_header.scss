@@ -1,0 +1,73 @@
+
+:root { --primary-color: #202020; --primary-color-button:#0578FF; }
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 64px;
+    box-sizing: border-box;
+    background: #F4F5F5;
+    position: relative;
+    
+    &__list {
+        display: flex;
+        align-items: center;
+        gap: 95px;
+        color: var(--primary-color);
+
+         &-item{
+           list-style: none;
+           font-size: 20px;
+           line-height: 24px;
+
+         &:hover{
+            font-weight: bold;
+            cursor: pointer;
+        }
+        }
+    }
+
+    &__logo{
+        height: 50px;
+        margin: 20px;
+    }
+
+    &_border-menu{
+        width: 30px;
+        height: 24px;
+        display: none;
+
+    }
+    &__menu{
+        width: 468px;
+        background-color: #0578FF;
+        position: absolute;
+        right: 0;
+        top: 32px;
+        color: white;
+        height: 0;
+        overflow: hidden;
+
+    }
+}
+
+@media (max-width: 768px) {
+    .header{
+        padding: 32px;
+        &_border-menu{
+            display: block;
+        }
+
+        &__list {
+        display: none;
+        }
+    }
+    
+}
+@media (max-width: 430px) {
+    .header{
+        padding: 32px 20px;
+    }
+    
+}

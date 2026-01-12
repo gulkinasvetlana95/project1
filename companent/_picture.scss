@@ -1,0 +1,159 @@
+.picture {
+  padding: 128px 64px;
+  background: #F4F5F6;
+  background: linear-gradient(0deg,rgba(244, 245, 246, 1) 0%, rgba(225, 238, 253, 1) 100%);
+
+
+  &_header{
+    font-size: 64px;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 24px;
+  }
+
+  &_main{
+    display: flex;
+    gap: 32px;
+  }
+
+  &_left{
+    width: 43.5%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    img {
+      object-fit: cover;
+      width: 100%;
+      height: 376px;
+      border-radius: 10px;
+    }
+  }
+
+  &_right {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    gap: 32px;
+    border-radius: 10px;
+  
+     &-top{
+       display: flex;
+       gap: 32px;
+      } 
+   }
+
+  &_images{
+    &-top-left {
+      object-fit: cover;
+      width: calc(40% - 16px);
+      height: 490px;
+      border-radius: 10px;
+      
+    }
+
+    &-top-right {
+        object-fit: cover;
+        width: calc(60% - 16px);
+        height: 490px;
+        border-radius: 10px;
+    }
+
+    &-top-bottom{
+      object-fit: cover;
+      width: 100%;
+      height: 265px;
+      border-radius: 10px;
+    }
+  }
+  
+}
+
+@media (max-width: 768px) {
+    .picture{
+      padding: 128px 32px;
+
+      &_main{
+       flex-direction: column;
+       gap: 24px;
+      }
+
+      &_left{
+       width: 100%;
+       flex-direction: column;
+       gap: 24px;
+      }
+
+      &_right{
+        width: 100%;
+      }
+
+      &_images{
+        &-top-left {
+          width: calc(60% - 16px);
+          height: 425px;
+        }
+
+        &-top-right {
+        width: calc(60% - 16px);
+        height: 425px;
+        }
+
+         &-top-bottom{
+          width: 100%;
+          height: 225px;
+         }
+    }
+}
+}
+@media (max-width: 430px) {
+  .picture{
+    padding: 64px 20px;
+
+    &_header{
+     font-size: 32px;
+    }
+
+    &_main{
+     gap: 12px;
+    }
+
+    &_left{
+      gap: 12px;
+       img {
+       object-fit: contain;
+       width: 100%;
+       height: 100%;
+       }
+    }
+
+    &_right {
+    gap: 12px;
+  
+     &-top{
+      gap: 12px;
+       flex-direction: column;
+       width: 100%;
+      } 
+    }
+
+    &_images{
+      gap: 12px;
+      &-top-left {
+        width: 100%;
+        height: 472px;
+      }
+
+      &-top-right {
+        width: 100%;
+        height: 472px;
+      }
+
+      &-top-bottom{
+       width: 100%;
+       height: 121px;
+      }
+    }
+
+  }
+}

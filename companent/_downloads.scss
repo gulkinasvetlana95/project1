@@ -1,0 +1,81 @@
+.downloads {
+    background-color: #FFC501;
+    display: flex;
+    padding: 128px 0 116px;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+
+    &_header{
+        font-size: 62px;
+        font-weight: bold;
+        color: var(--primary-color);
+    }
+
+    &_image{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 125px;
+
+        &-down{
+            display: contents;
+
+        }
+
+        img{
+            width: 17%;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .downloads{
+        gap: 32px;
+
+         &_header{
+        font-size: 40px;
+         }
+
+        &_image{
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            
+            &-down{
+                display: flex;
+                justify-content: center;
+                gap: 49px;
+            }
+
+            img{
+                width: 30%;
+            }
+        }
+    }
+} 
+@media (max-width: 430px) {
+    .downloads{
+        padding: 32px 46px;
+        gap: 30px;
+
+        &_header{
+        font-size: 32px;
+        text-align: center;
+         }
+        &_image{
+            gap: 30px;
+            
+          &-down{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+          }
+
+          img{
+           width: 44%;
+          }
+        }
+    }
+}
