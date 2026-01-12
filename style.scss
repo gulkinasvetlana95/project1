@@ -1,0 +1,14 @@
+@import 'project1/companent/header';
+@import 'project1/companent/main';
+@import 'project1/companent/counter';
+@import 'project1/companent/picture';
+@import 'project1/companent/resert';
+@import 'project1/companent/downloads';
+@import 'project1/companent/footer';
+@import 'project1/companent/faq';
+ 
+.wrapper {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
