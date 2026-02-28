@@ -20,11 +20,12 @@
         </ul>
         <img src="media/Menu.png" alt="menu" class="header_border-menu"/>
         <div class="header__menu">
+            <button id="menu-close-btn" class="BTN">X</button>
            <ul class="header__menu-list">
-            <li class="header__list-item">Mobile App</li>
-            <li class="header__list-item">FAQs</li>
-            <li class="header__list-item">Contact</li>
-            <li class="header__list-item">Sign Up</li>
+            <li class="header__menu-list-li">Mobile App</li>
+            <li class="header__menu-list-li">FAQs</li>
+            <li class="header__menu-list-li">Contact</li>
+            <li class="header__menu-list-li">Sign Up</li>
            </ul>
         </div>
     </header>
@@ -34,7 +35,6 @@
      <h1 class="main_title">Skip the Climbing, Catch the Bus</h1>
      <p class="main_text">We sell tickets to the best seats in the house – houses on wheels, that is!  
        Get ready for jaw-dropping views without breaking a sweat.</p>
-       <!-- БЛОК С ВВОДОМ ДАННЫХ -->
  <div class="main_btn">
       <div>
          <input class="main_btn-radio" type="radio" id="trip" name="radio" value="Round trip" checked>
@@ -48,34 +48,67 @@
 
       <div>
         <img class="main_imge" src="media/bluepeople.png" alt="blue people">
-            <button class="main_btn-input" type="submit">
+            <button class="main_btn-input" id="minus-btn" type="submit">
              <img class="main_img-btn"src="media/Minus.jpg" alt="minus">
             </button>
-            <span class="main_number">1</span>
-            <button class="main_btn-input" type="submit">
+            <span class="main_number" id="people">1</span>
+            <button class="main_btn-input" id="plus-btn" type="submit">
              <img class="main_img-btn" src="media/Plus2png.png" alt="plus">
             </button>
       </div>
 
 </div>
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->
 <div class="main_block">
      <div class="main_item">
          <p class="main_p"> Departure</p>
-            <input class="main_item-column" type="text"  placeholder="Your City/Station">
+            <input class="main_item-column" type="text" id="city"  placeholder="Your City/Station">
+              <div id="station" class="station"></div>
      </div>
     <div class="main_item">
             <p class="main_p"> Arrival</p>
-           <input class="main_item-column" type="text" placeholder="Where to?">
+           <input class="main_item-column" type="text" id="wherecity" placeholder="Where to?">
+              <div id="station-where" class="station-where"></div>
     </div>
      <div class="main_item">
            <p class="main_p"> Pick your lucky day </p>
-            <input class="main_item-column img" type="text" placeholder="Depart">
+           
+            <input class="main_item-column img" type="text" id="calendar_depart" placeholder="Depart">
     </div>
     <div class="main_item">
-            <input class="main_item-column img" type="text" placeholder="Return">
+            <input class="main_item-column img" type="text" id="calendar_return" placeholder="Return">
     </div>
      </div>
-     <button class="main_button">Find My Alpine Ride</button>
+    
+    <div class="calendar" id="calendar">
+    <div class="calendar_cry">
+
+         <div class="calendar_btns">
+        <button class="calendar_btns-prev" id="prev-btn"><img class="calendar_btns-img" src="media/arrow-left.png" alt="prev"></button>
+        
+        <div class="month-block">
+            <div id="month-year-1" class="calendar_month"></div>
+            <div id="day-names-1" class="calendar_day-names"></div>
+            <div id="calendar-days-1" class="calendar_days"></div>
+        </div>
+
+        <div class="month-block">
+            <div id="month-year-2" class="calendar_month"></div>
+            <div id="day-names-2" class="calendar_day-names"></div>
+            <div id="calendar-days-2" class="calendar_days"></div>
+        </div>
+
+        <button class="calendar_btns-next" id="next-btn"><img class="calendar_btns-img" src="media/arrow-right.png" alt="next"></button>
+        </div>
+        <div class="reset-apply">
+        <button class="reset" id="Reset">Reset</button>
+        <button class="apply" id="Apply">Apply</button>
+        </div>
+    </div>
+     
+</div>
+     
+     <button class="main_button" id="readi-btn">Find My Alpine Ride</button>
 </div>
 </div>
     <div class="main_image">
@@ -144,9 +177,9 @@
    <div class="faq_item">
      <div class="faq_question-box">
      <p class="faq_question">Alpine Bus Journeys?</p>
-     <img src="media/plus-black.png" alt="plus">
+     <img class="faq_plus-icon--clicked" src="media/plus-black.png" alt="plus">
      </div>
-     <p class="faq_answer">Forget crowded cities! Alpine Bus Journeys are your comfy seat with panoramic windows to breathtaking mountain vistas, charming villages, 
+     <p class="faq_answer--visible answerer">Forget crowded cities! Alpine Bus Journeys are your comfy seat with panoramic windows to breathtaking mountain vistas, charming villages, 
       and air so fresh it might make you yodel (please don't, unless you're outside).
       It's transportation with a side of unparalleled scenery (and maybe a hairpin turn).</p>
    </div>
@@ -154,37 +187,48 @@
    <div class="faq_item">
      <div class="faq_question-box">
      <p class="faq_question">What about seating options?</p>
-     <img src="media/plus-black.png" alt="plus">
+
+     <img class="faq_plus-icon--clicked" src="media/plus-black.png" alt="plus">
     </div>
+    <p class="faq_answer--visible answerer">Generally, you'll find comfy standard seats (great views, great value, maybe great new friends) 
+      and perhaps slightly better seats with extra legroom. 
+      All offer a front-row seat to the greatest show on Earth – the Alps!</p>
    </div>
 
    
    <div class="faq_item">
      <div class="faq_question-box">
      <p class="faq_question">What is the Alpine Wallet?</p>
-     <img src="media/plus-black.png" alt="plus">
+     <img class="faq_plus-icon--clicked" src="media/plus-black.png" alt="plus">
      </div>
+     <p class="faq_answer--visible answerer">It's your digital stash of cash that makes booking bus tickets 
+      smoother than a perfectly paved mountain road. Load it up and watch your travel dreams become reality faster than a bus goes downhill.</p>
    </div>
 
    <div class="faq_item">
      <div class="faq_question-box">
      <p class="faq_question">Why a Bus Station Fee?</p>
-     <img src="media/plus-black.png" alt="plus">
+     <img class="faq_plus-icon--clicked" src="media/plus-black.png" alt="plus">
      </div>
+     <p class="faq_answer--visible answerer">Your loyalty points for cruising the mountain roads! Higher scores might get you priority boarding (less elbowing for the best window seat!)
+       or maybe just bragging rights among fellow peak-passengers who prefer four wheels.</p>
    </div>
 
    <div class="faq_item">
      <div class="faq_question-box">
      <p class="faq_question">Vitae sollicitudin vitae libero tincidunt</p>
-     <img src="media/plus-black.png" alt="plus">
+     <img class="faq_plus-icon--clicked" src="media/plus-black.png" alt="plus">
      </div>
+     <p class="faq_answer--visible answerer">A small contribution to ensure the station is clean, has reasonably fresh mountain air (filtered from bus fumes), 
+      and enough signs pointing you towards your bus, not away from it. Sometimes covers the cost of moving rogue bicycles</p>
    </div>
 
    <div class="faq_item">
      <div class="faq_question-box">
      <p class="faq_question">Why are buses late?</p>
-     <img src="media/plus-black.png" alt="plus">
+     <img  class="faq_plus-icon--clicked" src="media/plus-black.png" alt="plus">
      </div>
+     <p class="faq_answer--visible answerer">Sometimes it's the weather (snow happens!), sometimes a sudden flock of particularly slow-moving sheep on the road, and sometimes the driver just had to stop for a photo of that view. Or maybe they got stuck behind a tractor. Welcome to "Mountain Road Time"!</p>
    </div>
 
 </div>
@@ -233,5 +277,6 @@
     </div>
   </div>
 </footer>
+<script type="module" src="scripts/script.js"></script>
 </body>
 </html>
