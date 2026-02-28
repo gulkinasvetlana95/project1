@@ -1,0 +1,35 @@
+@import 'project1/companent/header';
+@import 'project1/companent/main';
+@import 'project1/companent/counter';
+@import 'project1/companent/picture';
+@import 'project1/companent/resert';
+@import 'project1/companent/downloads';
+@import 'project1/companent/footer';
+@import 'project1/companent/faq';
+@import 'project1/companent/calendar';
+@import 'project1/companent/citi';
+ 
+.wrapper {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.toast{
+  width: 200px;
+  height: 100px;
+  position: fixed;
+  padding: 20px;
+  border-radius: 10px;
+  right: 0;
+  bottom: 0;
+  
+
+  &--error{
+    background-color: red;
+  }
+  &--success{
+    background-color: rgb(72, 248, 110);
+    
+  }
+}
